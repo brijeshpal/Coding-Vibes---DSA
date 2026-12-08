@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/brijeshpal/Coding-Vibes---DSA/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/brijeshpal/Coding-Vibes---DSA/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2097-valid-arrangement-of-pairs](https://github.com/brijeshpal/Coding-Vibes---DSA/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
+| [2256-minimum-average-difference](https://github.com/brijeshpal/Coding-Vibes---DSA/tree/main/2256-minimum-average-difference/) | Medium |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/brijeshpal/Coding-Vibes---DSA/tree/main/3041-maximize-consecutive-elements-in-an-array-after-modification/) | Hard |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/brijeshpal/Coding-Vibes---DSA/tree/main/3105-longest-strictly-increasing-or-strictly-decreasing-subarray/) | Easy |
 | [3331-find-subtree-sizes-after-changes](https://github.com/brijeshpal/Coding-Vibes---DSA/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -146,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/brijeshpal/Coding-Vibes---DSA/tree/main/1352-product-of-the-last-k-numbers/) | Medium |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/brijeshpal/Coding-Vibes---DSA/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [2256-minimum-average-difference](https://github.com/brijeshpal/Coding-Vibes---DSA/tree/main/2256-minimum-average-difference/) | Medium |
 | [3364-minimum-positive-sum-subarray](https://github.com/brijeshpal/Coding-Vibes---DSA/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
