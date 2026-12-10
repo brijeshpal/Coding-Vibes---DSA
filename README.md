@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/brijeshpal/Coding-Vibes---DSA/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2097-valid-arrangement-of-pairs](https://github.com/brijeshpal/Coding-Vibes---DSA/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 | [2256-minimum-average-difference](https://github.com/brijeshpal/Coding-Vibes---DSA/tree/main/2256-minimum-average-difference/) | Medium |
+| [2295-replace-elements-in-an-array](https://github.com/brijeshpal/Coding-Vibes---DSA/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/brijeshpal/Coding-Vibes---DSA/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/brijeshpal/Coding-Vibes---DSA/tree/main/3041-maximize-consecutive-elements-in-an-array-after-modification/) | Hard |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/brijeshpal/Coding-Vibes---DSA/tree/main/3105-longest-strictly-increasing-or-strictly-decreasing-subarray/) | Easy |
@@ -155,6 +156,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/brijeshpal/Coding-Vibes---DSA/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2295-replace-elements-in-an-array](https://github.com/brijeshpal/Coding-Vibes---DSA/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [3360-stone-removal-game](https://github.com/brijeshpal/Coding-Vibes---DSA/tree/main/3360-stone-removal-game/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/brijeshpal/Coding-Vibes---DSA/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Hash Table
@@ -162,6 +164,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/brijeshpal/Coding-Vibes---DSA/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1357-apply-discount-every-n-orders](https://github.com/brijeshpal/Coding-Vibes---DSA/tree/master/1357-apply-discount-every-n-orders) |
+| [2295-replace-elements-in-an-array](https://github.com/brijeshpal/Coding-Vibes---DSA/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/brijeshpal/Coding-Vibes---DSA/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [3331-find-subtree-sizes-after-changes](https://github.com/brijeshpal/Coding-Vibes---DSA/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3934-smallest-unique-subarray](https://github.com/brijeshpal/Coding-Vibes---DSA/tree/master/3934-smallest-unique-subarray) |
