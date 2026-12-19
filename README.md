@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1357-apply-discount-every-n-orders](https://github.com/brijeshpal/Coding-Vibes---DSA/tree/master/1357-apply-discount-every-n-orders) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/brijeshpal/Coding-Vibes---DSA/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/brijeshpal/Coding-Vibes---DSA/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/brijeshpal/Coding-Vibes---DSA/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [1992-find-all-groups-of-farmland](https://github.com/brijeshpal/Coding-Vibes---DSA/tree/main/1992-find-all-groups-of-farmland/) | Medium |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/brijeshpal/Coding-Vibes---DSA/tree/main/2088-count-fertile-pyramids-in-a-land/) | Hard |
 | [2097-valid-arrangement-of-pairs](https://github.com/brijeshpal/Coding-Vibes---DSA/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
@@ -60,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/brijeshpal/Coding-Vibes---DSA/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1844-replace-all-digits-with-characters](https://github.com/brijeshpal/Coding-Vibes---DSA/tree/main/1844-replace-all-digits-with-characters/) | Easy |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/brijeshpal/Coding-Vibes---DSA/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/brijeshpal/Coding-Vibes---DSA/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/brijeshpal/Coding-Vibes---DSA/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2301-match-substring-after-replacement](https://github.com/brijeshpal/Coding-Vibes---DSA/tree/main/2301-match-substring-after-replacement/) | Hard |
@@ -119,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/brijeshpal/Coding-Vibes---DSA/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/brijeshpal/Coding-Vibes---DSA/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/brijeshpal/Coding-Vibes---DSA/tree/main/2911-minimum-changes-to-make-k-semi-palindromes/) | Hard |
 | [3884-first-matching-character-from-both-ends](https://github.com/brijeshpal/Coding-Vibes---DSA/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 | [3983-subsequence-after-one-replacement](https://github.com/brijeshpal/Coding-Vibes---DSA/tree/main/3983-subsequence-after-one-replacement/) | Medium |
