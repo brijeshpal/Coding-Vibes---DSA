@@ -68,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/brijeshpal/Coding-Vibes---DSA/tree/main/2911-minimum-changes-to-make-k-semi-palindromes/) | Hard |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/brijeshpal/Coding-Vibes---DSA/tree/main/2914-minimum-number-of-changes-to-make-binary-string-beautiful/) | Medium |
 | [3331-find-subtree-sizes-after-changes](https://github.com/brijeshpal/Coding-Vibes---DSA/tree/master/3331-find-subtree-sizes-after-changes) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/brijeshpal/Coding-Vibes---DSA/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/brijeshpal/Coding-Vibes---DSA/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/brijeshpal/Coding-Vibes---DSA/tree/main/3841-palindromic-path-queries-in-a-tree/) | Hard |
 | [3884-first-matching-character-from-both-ends](https://github.com/brijeshpal/Coding-Vibes---DSA/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
@@ -116,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1202-smallest-string-with-swaps](https://github.com/brijeshpal/Coding-Vibes---DSA/tree/main/1202-smallest-string-with-swaps/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/brijeshpal/Coding-Vibes---DSA/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/brijeshpal/Coding-Vibes---DSA/tree/main/3041-maximize-consecutive-elements-in-an-array-after-modification/) | Hard |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/brijeshpal/Coding-Vibes---DSA/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/brijeshpal/Coding-Vibes---DSA/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Two Pointers
 | Problem Name | Difficulty |
@@ -134,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/brijeshpal/Coding-Vibes---DSA/tree/main/2086-minimum-number-of-food-buckets-to-feed-the-hamsters/) | Medium |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/brijeshpal/Coding-Vibes---DSA/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/brijeshpal/Coding-Vibes---DSA/tree/main/3789-minimum-cost-to-acquire-required-items/) | Medium |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/brijeshpal/Coding-Vibes---DSA/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Stack
@@ -181,6 +184,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2295-replace-elements-in-an-array](https://github.com/brijeshpal/Coding-Vibes---DSA/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2301-match-substring-after-replacement](https://github.com/brijeshpal/Coding-Vibes---DSA/tree/main/2301-match-substring-after-replacement/) | Hard |
 | [3331-find-subtree-sizes-after-changes](https://github.com/brijeshpal/Coding-Vibes---DSA/tree/master/3331-find-subtree-sizes-after-changes) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/brijeshpal/Coding-Vibes---DSA/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3934-smallest-unique-subarray](https://github.com/brijeshpal/Coding-Vibes---DSA/tree/master/3934-smallest-unique-subarray) |
 ## Design
 | Problem Name | Difficulty |
@@ -244,4 +248,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2301-match-substring-after-replacement](https://github.com/brijeshpal/Coding-Vibes---DSA/tree/main/2301-match-substring-after-replacement/) | Hard |
+## Counting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/brijeshpal/Coding-Vibes---DSA/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 <!---LeetCode Topics End-->
