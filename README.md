@@ -76,6 +76,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3561-resulting-string-after-adjacent-removals](https://github.com/brijeshpal/Coding-Vibes---DSA/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/brijeshpal/Coding-Vibes---DSA/tree/main/3841-palindromic-path-queries-in-a-tree/) | Hard |
 | [3884-first-matching-character-from-both-ends](https://github.com/brijeshpal/Coding-Vibes---DSA/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
+| [3894-traffic-signal-color](https://github.com/brijeshpal/Coding-Vibes---DSA/tree/main/3894-traffic-signal-color/) | Easy |
 | [3983-subsequence-after-one-replacement](https://github.com/brijeshpal/Coding-Vibes---DSA/tree/main/3983-subsequence-after-one-replacement/) | Medium |
 ## Divide and Conquer
 | Problem Name | Difficulty |
@@ -117,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3411-maximum-subarray-with-equal-products](https://github.com/brijeshpal/Coding-Vibes---DSA/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/brijeshpal/Coding-Vibes---DSA/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/brijeshpal/Coding-Vibes---DSA/tree/main/3789-minimum-cost-to-acquire-required-items/) | Medium |
+| [3894-traffic-signal-color](https://github.com/brijeshpal/Coding-Vibes---DSA/tree/main/3894-traffic-signal-color/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -185,6 +187,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3360-stone-removal-game](https://github.com/brijeshpal/Coding-Vibes---DSA/tree/main/3360-stone-removal-game/) | Easy |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/brijeshpal/Coding-Vibes---DSA/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3842-toggle-light-bulbs](https://github.com/brijeshpal/Coding-Vibes---DSA/tree/main/3842-toggle-light-bulbs/) | Easy |
+| [3894-traffic-signal-color](https://github.com/brijeshpal/Coding-Vibes---DSA/tree/main/3894-traffic-signal-color/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
