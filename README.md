@@ -251,6 +251,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Graph Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1791-find-center-of-star-graph](https://github.com/brijeshpal/Coding-Vibes---DSA/tree/main/1791-find-center-of-star-graph/) | Easy |
 | [2097-valid-arrangement-of-pairs](https://github.com/brijeshpal/Coding-Vibes---DSA/tree/main/2097-valid-arrangement-of-pairs/) | Hard |
 ## Eulerian Circuit
 | Problem Name | Difficulty |
